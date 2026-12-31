@@ -18,7 +18,7 @@ organizations:
   url: "https://en.saitama-u.ac.jp/"
 
 # Short bio (displayed in user profile at end of posts)
-bio: 埼玉大学大学院理工学研究科博士後期課程に在籍。計算とものづくりを通じて人の感覚や体験を設計する方法を研究。現在は味や食感の設計と、個人の好みに合う配合の探索に取り組む。
+bio: 埼玉大学大学院理工学研究科博士後期課程に在籍しています。計算とものづくりを通じて人の感覚や体験を設計する方法を研究しています。現在は味や食感の設計と、個人の好みに合う配合の探索に取り組んでいます。
 
 interests:
 - Extended Reality
@@ -123,8 +123,8 @@ user_groups:
 - Visitors
 ---
 
-[埼玉大学](https://en.saitama-u.ac.jp/)大学院理工学研究科博士後期課程に在籍。指導教員は[Parinya Punpongsanon](https://punpongsanon.info/)准教授。2024年10月より[JST ACT-X](https://www.jst.go.jp/kisoken/act-x/)研究代表者、2026年4月より日本学術振興会特別研究員（DC2）。
+[埼玉大学](https://en.saitama-u.ac.jp/)大学院理工学研究科博士後期課程に在籍しています。指導教員は[Parinya Punpongsanon](https://punpongsanon.info/)准教授です。2024年10月より[JST ACT-X](https://www.jst.go.jp/kisoken/act-x/)の研究代表者を務め、2026年4月より日本学術振興会特別研究員（DC2）としても研究に取り組んでいます。
 
-計算とものづくりを通じて、人の感覚や体験を設計する方法を研究。現在は、食品の内部構造や調味料の配置を変えて味や食感を調整する技術を開発している。試食時の評価をもとに、個人の好みに合う配合を探る研究にも取り組む。
+計算とものづくりを通じて、人の感覚や体験を設計する方法を研究しています。現在は、食品の内部構造や調味料の配置を変えて味や食感を調整する技術を開発しています。試食時の評価をもとに、個人の好みに合う配合を探る研究にも取り組んでいます。
 
-専門分野はヒューマン・コンピュータ・インタラクション（HCI）、デジタルファブリケーション、Human-Food Interaction。主な発表先は ACM UIST、ACM DIS、SIGGRAPH Asia、IEEE VR など。論文掲載誌は IEEE TVCG、Frontiers in Nutrition、Applied Food Research など。
+専門分野はヒューマン・コンピュータ・インタラクション（HCI）、デジタルファブリケーション、Human-Food Interaction です。研究成果は ACM UIST、ACM DIS、SIGGRAPH Asia、IEEE VR などで発表しています。論文は IEEE TVCG、Frontiers in Nutrition、Applied Food Research などに掲載されています。
