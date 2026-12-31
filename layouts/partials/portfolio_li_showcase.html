@@ -34,7 +34,11 @@
     <div class="col-lg-3 col-12 feature-image">
       {{ $resource := ($item.Resources.ByType "image").GetMatch "*featured*" }}
       {{ with $resource }}
-      {{ $display_image := .Fit "1040x1040 webp q80" }}
+      {{ $preview := . }}
+      {{ range $item.Params.image.thumbnail_crops }}
+        {{ $preview = $preview.Crop . }}
+      {{ end }}
+      {{ $display_image := $preview.Fit "1040x1040 webp q80" }}
       <!-- Check if there's a link for the item and wrap image with it -->
       {{ if $do_link}}<a href="{{ $link }}" {{ $target | safeHTMLAttr }}>{{end}}
         <img class="project-image" src="{{ $display_image.RelPermalink }}"
@@ -62,7 +66,7 @@
       <div class="article-subtitle project-members">
       <span><b>{{ i18n "project_members" }}: </b></span>
       <span class="">
-        {{ partial "page_metadata_authors" $item }}
+        {{ partial "page_metadata_authors" $item | strings.TrimSuffix "," | safeHTML }}
       </span>
       </div>
       {{ end }}
@@ -70,7 +74,7 @@
       {{ $presented := $item.Params.presented }}
       {{ if $presented }}
         <div class="article-subtitle left-text ml-0 mr-0 mb-2 mt-0">
-          <b>{{ i18n "project_presented_at" }}</b>
+          <b>{{ $item.Params.venue_label | default (i18n "project_presented_at") }}</b>
           {{ $length := len $item.Params.presented }}
           {{ range $index, $element := $item.Params.presented }}
             {{ $element | markdownify | emojify }}
