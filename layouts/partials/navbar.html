@@ -4,6 +4,7 @@
 
 {{/* Get site logo. */}}
 {{ $show_logo := site.Params.main_menu.show_logo | default true }}
+{{ $brand := index (split site.Title " | ") 0 }}
 {{ $has_logo := fileExists "assets/images/logo.png" | or (fileExists "assets/images/logo.svg") }}
 {{ $logo := "" }}
 {{ if $has_logo }}
@@ -19,7 +20,7 @@
         {{- if $has_logo -}}
           <img src="{{ $logo.RelPermalink }}" alt="{{ site.Title }}">
         {{- else -}}
-          {{- site.Title -}}
+          {{- $brand -}}
         {{- end -}}
       </a>
     </div>
@@ -38,7 +39,7 @@
       {{- if $has_logo -}}
         <img src="{{ $logo.RelPermalink }}" alt="{{ site.Title }}">
       {{- else -}}
-        {{- site.Title -}}
+        {{- $brand -}}
       {{- end -}}
       </a>
     </div>

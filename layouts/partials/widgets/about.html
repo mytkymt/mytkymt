@@ -37,7 +37,15 @@
       <div class="portrait-title">
         {{/* The person's name is the single <h1> of the homepage. */}}
         {{ if $page.Params.widget }}<h1 class="portrait-name">{{ $person_page.Title }}</h1>{{ else }}<p class="portrait-name">{{ $person_page.Title }}</p>{{ end }}
-        {{ with $person.role }}<p class="portrait-role">{{ . | markdownify | emojify }}</p>{{ end }}
+        {{ with $person.role }}
+        <p class="portrait-role">
+          {{- if eq site.Language.Lang "ja" -}}
+            {{- range $i, $role := split . " / " }}{{ if $i }}<br>{{ end }}{{ $role | markdownify | emojify }}{{ end -}}
+          {{- else -}}
+            {{- . | markdownify | emojify -}}
+          {{- end -}}
+        </p>
+        {{ end }}
 
         {{/* Skip malformed entries, so a `url` without a `name` can never emit
              an empty, unnamed link (as the previous YAML did). */}}

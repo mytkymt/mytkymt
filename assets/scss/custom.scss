@@ -263,6 +263,29 @@ html[lang^="ja"] body {
   line-height: 1.9;
 }
 
+html[lang^="ja"] #navbar-content .nav-link {
+  white-space: nowrap;
+}
+
+/* The grid column already provides side gutters for the Japanese role. */
+html[lang^="ja"] #profile {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Keep the menu and the fellowship title intact on smaller desktops. */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  html[lang^="ja"] #navbar-content .nav-link {
+    font-size: 16px;
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+
+  html[lang^="ja"] #profile .portrait-role {
+    font-size: 17px;
+  }
+}
+
 html[lang^="ja"] p,
 html[lang^="ja"] li {
   /* Avoid breaking a line right before a closing bracket or punctuation. */
@@ -472,8 +495,7 @@ h1, h2, h3, h4, h5, h6 {
     padding: 0 0.75rem;
   }
 
-  /* The bilingual site title is long enough to run under the search and
-     language icons on narrow screens; keep it inside its own column. */
+  /* Keep the site title clear of the search and language icons. */
   .navbar-brand-mobile-wrapper {
     min-width: 0;
     flex: 1 1 auto;
