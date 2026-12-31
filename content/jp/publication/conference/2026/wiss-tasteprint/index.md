@@ -8,7 +8,7 @@
   "date": "2026-12-09",
   "publishDate": "2026-12-06",
   "publication_types": [
-    "4"
+    "5"
   ],
   "publication": "第34回インタラクティブシステムとソフトウェアに関するワークショップ（WISS 2026）、デモ発表",
   "projects": [

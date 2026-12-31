@@ -11,7 +11,7 @@
     "Food"
   ],
   "presented": [
-    "ACM UIST’26 Doctoral Symposium（採択・発表予定）"
+    "ACM UIST’26 Doctoral Symposium"
   ],
   "url_pdf": "/ja/publication/conference/2026/uist-ds/uist-ds.pdf",
   "links": [
@@ -30,4 +30,4 @@
 
 食品内部への情報埋め込みと味の空間配置と型成形による食感の調整を組み合わせます。試食後の嗜好評価を次の食品の作製に反映する方法も検討しています。
 
-これまでの研究を踏まえて、意図した体験を食品の構造や製造条件へ対応づける設計方法と評価方法の構築を進めています。ACM UIST 2026 Doctoral Symposiumに採択され、2026年11月2日に発表予定です。
+これまでの研究を踏まえて、意図した体験を食品の構造や製造条件へ対応づける設計方法と評価方法の構築を進めています。2026年11月2日にデトロイトで開催されたACM UIST 2026 Doctoral Symposiumで、この研究を発表しました。

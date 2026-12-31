@@ -10,7 +10,7 @@
   "date": "2026-12-09",
   "publishDate": "2026-12-06",
   "publication_types": [
-    "4"
+    "5"
   ],
   "publication": "34th Workshop on Interactive Systems and Software (WISS 2026), Demonstrations",
   "projects": [

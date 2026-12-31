@@ -11,7 +11,7 @@
     "Food"
   ],
   "presented": [
-    "ACM UIST’26 Doctoral Symposium (accepted; presentation forthcoming)"
+    "ACM UIST’26 Doctoral Symposium"
   ],
   "url_pdf": "/publication/conference/2026/uist-ds/uist-ds.pdf",
   "links": [
@@ -30,4 +30,4 @@ My doctoral research investigates how computational food fabrication can shape *
 
 The research connects edible information tags, spatial seasoning placement, computational molding for temporal texture, and preference-based fabrication. Ongoing work develops methods for mapping intended experiences to food structures and fabrication parameters, and evaluating the resulting experiences.
 
-The research has been accepted to the ACM UIST 2026 Doctoral Symposium, with a presentation scheduled for November 2, 2026.
+I presented this research at the ACM UIST 2026 Doctoral Symposium in Detroit on November 2, 2026.

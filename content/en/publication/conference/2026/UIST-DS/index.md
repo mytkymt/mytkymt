@@ -29,6 +29,6 @@
 }
 ---
 
-Accepted to the ACM UIST 2026 Doctoral Symposium. The presentation is scheduled for November 2, 2026, in Detroit.
+I presented this work at the ACM UIST 2026 Doctoral Symposium in Detroit on November 2, 2026.
 
 This paper outlines my doctoral research on computational design of culinary experiences across anticipation before eating, sensory changes during eating, and reflection afterward. It connects hidden edible tags, spatial seasoning placement, temporal texture, coupled flavor release, and preference-based food fabrication.
