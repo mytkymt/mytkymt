@@ -27,6 +27,7 @@ publication_types: ["3"]
 # Publication name and optional abbreviated publication name.
 publication: "Designing Interactive Systems Conference (DIS '26)"
 #publication_short: TVCG
+award_venue: "ACM DIS 2026"
 Award: "Best Paper Honorable Mention"
 
 abstract: 

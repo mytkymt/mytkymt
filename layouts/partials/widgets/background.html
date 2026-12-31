@@ -101,6 +101,13 @@
               {{ range .items }}
                 <li>{{ . | markdownify | emojify }}</li>
               {{ end }}
+              {{ if .include_review_awards }}
+                {{ with site.GetPage "/achievement" }}
+                  {{ range .Params.review_awards }}
+                    <li>{{ .venue }} ({{ .years }}) — {{ .award }}</li>
+                  {{ end }}
+                {{ end }}
+              {{ end }}
             </ul>
           {{ else }}
             <p>No items available.</p>

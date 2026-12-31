@@ -28,7 +28,8 @@ publication_types: ["5"]
 
 # Publication name and optional abbreviated publication name.
 publication: "第66回システム制御情報学会研究発表講演会講演論文集（SCI'22）"
-Award: "学生発表奨励賞"
+award_venue: "SCI 2022"
+Award: "SCI学生発表賞（共著・受賞者：松田綾美）"
 
 # Summary. An optional shortened abstract.
 summary: 

@@ -97,18 +97,31 @@
 
   {{/* Activities belong in the achievements section alongside the paper list. */}}
   {{ $activities := where site.RegularPages "Type" "achievement" }}
+  {{ $awardedPapers := where (where site.RegularPages "Type" "publication") "Params.award" "ne" nil }}
+  {{ $reviews := (site.GetPage "/achievement").Params.review_awards }}
   {{ range $kind := slice "award" "selection_presentation" "creative_collaboration" }}
     {{ $matching := where $activities "Params.achievement_kind" $kind }}
-    {{ with $matching }}
+    {{ if or $matching (and (eq $kind "award") (or $awardedPapers $reviews)) }}
       <h3 class="mt-4">{{ i18n (printf "achievement_%s" $kind) }}</h3>
       <ul class="achievement-list">
-        {{ range sort . "Date" "desc" }}
+        {{ range sort $matching "Date" "desc" }}
           <li class="mb-3">
             <a href="{{ .RelPermalink }}">{{ .Title }}</a>
             <span class="text-muted">({{ .Date.Format "2006-01-02" }})</span>
             {{ with .Params.summary }}<p class="mb-1">{{ . | markdownify }}</p>{{ end }}
             {{ partial "page_links" (dict "page" . "is_list" 1) }}
           </li>
+        {{ end }}
+        {{ if eq $kind "award" }}
+          {{ range $awardedPapers.ByDate.Reverse }}
+            <li class="mb-3">
+              {{ .Params.award_venue }} — {{ .Params.award }}
+              <p class="mb-1"><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+            </li>
+          {{ end }}
+          {{ range $reviews }}
+            <li class="mb-3">{{ .venue }} — {{ .award }}</li>
+          {{ end }}
         {{ end }}
       </ul>
     {{ end }}

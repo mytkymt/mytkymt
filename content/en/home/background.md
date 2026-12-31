@@ -19,12 +19,11 @@ author = "admin"
 
 [[sections]]
 subtitle = "Review"
+include_review_awards = true
 items = [
   "ACM SCF (2026)",
   "ICXR (2026)",
   "IEEE VR Workshop (2025, 2026)",
-  "ACM CHI (2025, 2026, 2027) — 2 Special Recognitions for Outstanding Reviews",
-  "ACM UIST (2025) — 1 Special Recognition for Outstanding Reviews",
 ]
 
 +++

@@ -28,7 +28,8 @@ publication_types: ["5"]
 
 # Publication name and optional abbreviated publication name.
 publication: "第66回システム制御情報学会研究発表講演会講演論文集（SCI'22）"
-Award: "学生発表奨励賞"
+award_venue: "SCI 2022"
+Award: "Student Presentation Award (awarded to co-author A. Matsuda)"
 
 # Summary. An optional shortened abstract.
 summary: 
