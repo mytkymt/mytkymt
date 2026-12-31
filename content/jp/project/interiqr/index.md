@@ -9,6 +9,9 @@ date: "2022-04-27T00:00:00Z"
 
 # Optional external URL for project (replaces project detail page).
 external_link: ""
+links:
+  - name: "関連論文を探す ↗"
+    url: "https://hci-research-trails.vercel.app/papers?scope=core&paper=10.1145%2F3526113.3545669&related=1"
 
 authors:
   - Yamato Miyatake

@@ -50,6 +50,11 @@
     weight = 40
 
   [[ja.menu.main]]
+    name = "研究ツール"
+    url = "#tools"
+    weight = 45
+
+  [[ja.menu.main]]
     name = "取材・お問い合わせ"
     url = "#contact"
     weight = 50

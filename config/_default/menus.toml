@@ -23,6 +23,11 @@ name = "Experience"
 url = "#background"
 weight = 10
 
+[[main]]
+name = "Tools"
+url = "#tools"
+weight = 40
+
   [[main]]
   name = "CV"
   url = "/files/CV.pdf"
