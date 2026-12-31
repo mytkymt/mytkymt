@@ -123,8 +123,8 @@ user_groups:
 - Visitors
 ---
 
-[埼玉大学](https://en.saitama-u.ac.jp/)大学院理工学研究科博士後期課程に在籍しています。指導教員は[Parinya Punpongsanon](https://punpongsanon.info/)准教授です。2024年10月より[JST ACT-X](https://www.jst.go.jp/kisoken/act-x/)の研究代表者を務め、2026年4月より日本学術振興会特別研究員（DC2）としても研究に取り組んでいます。
+[埼玉大学](https://en.saitama-u.ac.jp/)大学院理工学研究科博士後期課程に在籍しています（指導教員：[Parinya Punpongsanon](https://punpongsanon.info/)准教授）。2024年10月より [JST ACT-X](https://www.jst.go.jp/kisoken/act-x/)の研究代表者を務め、2026年4月より日本学術振興会特別研究員（DC2）としても研究に取り組んでいます。
 
 計算とものづくりを通じて、人の感覚や体験を設計する方法を研究しています。現在は、食品の内部構造や調味料の配置を変えて味や食感を調整する技術を開発しています。試食時の評価をもとに、個人の好みに合う配合を探る研究にも取り組んでいます。
 
-専門分野はヒューマン・コンピュータ・インタラクション（HCI）、デジタルファブリケーション、Human-Food Interaction です。研究成果は ACM UIST、ACM DIS、SIGGRAPH Asia、IEEE VR などで発表しています。論文は IEEE TVCG、Frontiers in Nutrition、Applied Food Research などに掲載されています。
+専門分野はヒューマン・コンピュータ・インタラクション（HCI）です。特にハプティクス、デジタルファブリケーション、Food HCI に興味があります。主な発表先は ACM CHI、UIST、DIS などです。HCI 以外でも、IEEE VR、IEEE TVCG、Frontiers in Nutrition、Applied Food Research などで研究成果を発表しています。
