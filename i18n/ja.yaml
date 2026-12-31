@@ -116,6 +116,8 @@
   translation: 報道
 - id: award
   translation: 受賞
+- id: achievement_award
+  translation: 表彰
 - id: achievement_creative_collaboration
   translation: 制作協力
 - id: achievement_selection_presentation

@@ -10,15 +10,14 @@ authors:
 venue_label: "Accepted at"
 presented: ["ACM CHI 2027 (Paper)"]
 image:
-  placement: 2
-  alt_text: "FlavorOpt prints a sample, collects a comparison with the previous taste, and uses that choice to select the next recipe."
-  # Show the three implementation photos on the project list.
-  thumbnail_crops: ["1080x375 BottomRight", "686x332 TopLeft"]
+  alt_text: "A star-shaped bite of mashed potato on the print bed beneath the seasoning nozzles."
 ---
 
 Once you eat a sample, tasting it again requires another portion. **FlavorOpt** asks whether you can find a flavor you prefer by comparing each new bite with your memory of the preceding one.
 
 A 3D food printer prepares a bite of mashed potato about every three minutes. Starting with the second bite, you tell FlavorOpt whether you preferred that bite or the one before it. FlavorOpt uses preferential Bayesian optimization to adjust the balance of sweetness, saltiness, sourness, bitterness, and umami for the next bite.
+
+![A participant uses a phone to choose between the current bite and the previous one.](preference.webp)
 
 In a blind tasting immediately after the session, **14 of 18 participants** preferred the final recipe to the one they had chosen at the start. A follow-up could not establish whether that preference lasted.
 

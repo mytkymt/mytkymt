@@ -97,7 +97,7 @@
 
   {{/* Activities belong in the achievements section alongside the paper list. */}}
   {{ $activities := where site.RegularPages "Type" "achievement" }}
-  {{ range $kind := slice "selection_presentation" "creative_collaboration" }}
+  {{ range $kind := slice "award" "selection_presentation" "creative_collaboration" }}
     {{ $matching := where $activities "Params.achievement_kind" $kind }}
     {{ with $matching }}
       <h3 class="mt-4">{{ i18n (printf "achievement_%s" $kind) }}</h3>
